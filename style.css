@@ -95,7 +95,7 @@ dl{margin:0}dt{font-size:21px;letter-spacing:-.03em}dd{margin:9px 0 24px;color:#
 .identity .label{line-height:1.5}
 .portrait{position:relative;flex:none;width:clamp(105px,9.6vw,146px);aspect-ratio:1;margin-left:-5px}
 .headshot{position:absolute;inset:9%;border-radius:50%;overflow:hidden}
-.headshot img{width:100%;height:100%;display:block;object-fit:cover;transform:scale(2.86);transform-origin:49.5% 51%;filter:brightness(1.12)}
+.headshot img{width:100%;height:100%;display:block;object-fit:cover}
 .halo{position:absolute;width:100%;inset:0;pointer-events:none}
 @media(prefers-reduced-motion:no-preference){
 .halo{animation:spin 22s linear infinite}
