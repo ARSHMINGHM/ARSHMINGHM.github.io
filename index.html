@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="style.css"><script defer src="motion.js"></script>
 </head><body id="top">
 <header><a href="#top" aria-label="Armin Mashhadi Ebrahim, home"><svg width="74" height="36" viewBox="0 0 74 36" aria-hidden="true"><path d="M0 33 16 3 32 33H22L16 20 10 33ZM26 3H36L46 20 56 3H65V33H56V20L46 36Z"/><circle cx="70" cy="6" r="4" fill="#ed4526"/></svg></a>
-<nav><a href="#work">Projects</a><a href="#teaching">Teaching</a><a href="#record">Academics</a></nav>
+<nav><a href="#research">Research</a><a href="#work">Projects</a><a href="#teaching">Teaching</a><a href="#record">Academics</a></nav>
 <a class="contact" href="mailto:armin.mashhadi.ebrahim@gmail.com">Get in touch <span>↗</span></a></header>
 <main>
 <div class="hero">
@@ -38,14 +38,56 @@
 </svg>
 <figcaption><span>Fig. 01 &nbsp; / &nbsp; Optical signal</span><button type="button" aria-label="Pause animation">Ⅱ</button></figcaption>
 </figure></div>
+<section id="research" class="split">
+<div><h2>Research</h2><div class="label sub"><i></i> LiFi Communication Team</div></div>
+<div><h3>From a blinking LED to an 8 × 8 grid</h3>
+<p>I joined the LiFi team at Shahid Beheshti University in July 2025 under Prof. Sadough. My first link sent text between two Arduino boards. A light-dependent resistor picked up changes in brightness from a single LED.</p>
+<p>For my bachelor’s project, my teammate and I moved to a camera receiver. The challenge changed from detecting a blink to locating a grid, correcting its perspective and identifying the symbol in each cell.</p>
+<p>I’m interested in how much numerical precision a classifier needs and how to turn image processing algorithms into hardware that can work on a stream of pixels.</p>
+<a class="inline" href="#cube">Explore CubeOCC ↓</a></div>
+</section>
 <section id="work"><div class="sectionhead"><h2>Selected projects</h2><a href="https://github.com/ARSHMINGHM">GitHub <span>↗</span></a></div>
-<article><div class="tile t0"></div><div><div class="label">Bachelor’s project · FPGA</div><h3><a href="https://github.com/ARSHMINGHM/CubeOCC">CubeOCC <span>↗</span></a></h3></div><p>How can a camera read an 8 × 8 grid of light? In a two-person project, I built the frame generator, contributed RTL for perspective correction and integrated a fixed-point classifier with UART. We’ve reached simulation and synthesis. Physical FPGA testing is still ahead.</p></article>
+<article id="cube"><div class="tile t0"></div><div><div class="label">Bachelor’s project · FPGA</div><h3><a href="https://github.com/ARSHMINGHM/CubeOCC">CubeOCC <span>↗</span></a></h3></div><p>I generated optical frames and implemented Hamming encoding. On the receiver, I contributed RTL for selecting the grid and correcting its perspective. I tested PCA and LDA features, exported fixed-point models and integrated the classifier and UART modules in simulation. The design is at the simulation and synthesis stage. FPGA board testing is pending.</p></article>
 <article><div class="tile t1"></div><div><div class="label">Optical link · Arduino</div><h3><a href="https://github.com/SBU-Lifi-Communication/lifi_sending_text_arduino_7_25_2025">Light to text <span>↗</span></a></h3></div><p>I built and calibrated a receiver that reads text sent by a blinking LED. I tested the message framing in loopback, then ran the link across two separate Arduino boards.</p></article>
 <article><div class="tile t2"></div><div><div class="label">Image processing · HLS</div><h3><a href="https://github.com/ARSHMINGHM/Real-Time-Edge-Detection-on-FPGA-VHDL-">Haar wavelets <span>↗</span></a></h3></div><p>I split 2 × 2 pixel blocks into four frequency bands to capture changes in brightness. I tested the transform in Python and C, then generated RTL with Vivado HLS.</p></article>
-<article><div class="tile t3"></div><div><div class="label">Speech · Machine learning</div><h3><a href="https://arshminghm.github.io/Spoken-Language-Identification-SLID-Project/">Spoken language ID <span>↗</span></a></h3></div><p>I extracted MFCC and log-Mel features from speech in four languages and compared three classifiers using the same audio features.</p></article>
-</section>
-<section id="teaching" class="split"><h2>Teaching</h2><div><h3>Shahid Beheshti University</h3><p>I coordinate teaching assistants for Logic Circuits and Communication Systems. For Signals and Systems, I led weekly tutorials and wrote exam practice sets. I also recorded AVR programming lessons for Digital Systems II.</p>
-<h3>DGUT–CNAM</h3><p>I developed about 40 digital signal processing problems with worked solutions and refined them with Prof. Sadough.</p></div></section>
-<section id="record" class="split"><h2>Academics</h2><div><h3>B.Sc. in Electrical Engineering</h3><p>Shahid Beheshti University, Tehran · 2022–present<br>GPA 17.31/20 across 124 graded credits. Bachelor’s project 20/20.</p>
+<article><div class="tile t3"></div><div><div class="label">Speech · Machine learning</div><h3><a href="https://arshminghm.github.io/Spoken-Language-Identification-SLID-Project/">Spoken language ID <span>↗</span></a></h3></div><p>I extracted MFCC and log-Mel features from speech in four languages and compared a support vector machine, a multilayer perceptron and a decision tree.</p></article>
+<div class="archive"><h3>More engineering work</h3>
+<details><summary>Quadcopter integration</summary><div><div class="label">Xerox UAV Team · Feb–Aug 2025</div><p>I selected and integrated the electronics for a 10-inch quadcopter, assembled the airframe and tuned the flight controller in INAV. The repository contains flight logs and configuration backups.</p><a class="inline" href="https://github.com/ARSHMINGHM/INAV_From_Xerox_Team">View repository ↗</a></div></details>
+<details><summary>Document scanner</summary><div><div class="label">Python · OpenCV · NumPy</div><p>I built two ways to straighten a photographed page. The user can mark its corners, or the program can estimate them from edges, contours and Hough lines. A perspective transform then maps the page to a rectangle.</p><a class="inline" href="https://github.com/ARSHMINGHM/Document-Scanner-Using-Python-and-OpenCV">View repository ↗</a></div></details>
+<details><summary>Embedded home controller</summary><div><div class="label">ATmega32 · C · Proteus</div><p>I built a button-operated menu for a 16 × 2 LCD. It displays LM35 temperature readings and lets the user adjust LED brightness through pulse-width modulation and choose one of three fan speeds.</p><a class="inline" href="https://github.com/ARSHMINGHM/Home-Monitoring-and-Control-System-with-ATmega32">View repository ↗</a></div></details>
+<details><summary>Symbol classification</summary><div><div class="label">TensorFlow · OpenCV</div><p>I converted images to grayscale and resized them to 50 × 50 pixels for a notebook that classifies three types of symbols.</p><a class="inline" href="https://github.com/ARSHMINGHM/Applications-of-Machine-Learning-in-Image-Classification-Feature-Extraction">View repository ↗</a></div></details>
+</div></section>
+<section id="teaching" class="split"><div><h2>Teaching</h2><div class="label sub"><i></i> Teaching assistant · Since 2025</div></div>
+<div class="roles">
+<div class="label">Shahid Beheshti University · Fall 2026</div>
+<h3>Course coordination</h3><p>I coordinate the homework and project teams for Logic Circuits with Dr. Nazari. In Fundamentals of Communication Systems, I coordinate the TA team and prepare quizzes and mini-projects with Prof. Sadough. I also assist Prof. Kazemi in Advanced Programming.</p>
+<div class="label">Shahid Beheshti University · Spring 2026</div>
+<h3>Signals and Systems</h3><p>I led weekly tutorials, wrote three assignments and four exam practice sets, and helped write and grade exams.</p>
+<h3>Digital Systems II</h3><p>I recorded AVR programming lessons, prepared the assignments and final project, and interviewed students about their implementations.</p>
+<div class="label">DGUT–CNAM · Oct 2025 – Feb 2026</div>
+<h3>Digital Signal Processing</h3><p>I developed about 40 problems with worked solutions and refined them with Prof. Sadough for the joint program.</p>
+<details><summary>Earlier appointments</summary><p>In 2025, I taught Digital Systems I tutorials and prepared and graded assignments. I also assisted in Communication Systems and Signals and Systems, and designed reading, writing and speaking exercises for Technical English.</p></details>
+</div></section>
+<section id="record" class="split"><div><h2>Academics</h2><div class="label sub"><i></i> Tehran · 2022–present</div></div>
+<div><h3>B.Sc. in Electrical Engineering</h3><p>Shahid Beheshti University</p>
+<div class="numbers"><div><strong>17.31<small>/20</small></strong>GPA</div><div><strong>124</strong>Graded credits</div><div><strong>20<small>/20</small></strong>Thesis</div></div>
+<details><summary>Selected course grades</summary><table><thead><tr><th>Course</th><th>Mark / 20</th></tr></thead><tbody>
+<tr><td>Digital Systems I</td><td>20</td></tr>
+<tr><td>Digital Systems II</td><td>20</td></tr>
+<tr><td>Computer Programming</td><td>20</td></tr>
+<tr><td>Advanced Programming</td><td>20</td></tr>
+<tr><td>Automated Digital Circuit Design Using VHDL</td><td>19.1</td></tr>
+<tr><td>Embedded Systems</td><td>19</td></tr>
+<tr><td>Internet of Things</td><td>19</td></tr>
+<tr><td>Digital Communication</td><td>18.46</td></tr>
+<tr><td>Fundamentals of Communication Systems</td><td>18.05</td></tr>
+<tr><td>Signals and Systems</td><td>17.2</td></tr>
+<tr><td>Machine Learning</td><td>17.1</td></tr>
+</tbody></table><p>Current coursework includes Digital Signal Processing and Microprocessor Systems.</p></details>
 <a class="doc" href="cv.pdf">Curriculum vitae <small>PDF ↗</small></a><a class="doc" href="transcript.pdf">Unofficial transcript <small>PDF ↗</small></a></div></section>
-</main><footer><a href="mailto:armin.mashhadi.ebrahim@gmail.com">armin.mashhadi.ebrahim@gmail.com</a><a href="https://www.linkedin.com/in/armin-mashhadi-ebrahim/">LinkedIn ↗</a><a href="https://github.com/ARSHMINGHM">GitHub ↗</a><a href="#top">Top ↑</a></footer></body></html>
+<section class="split"><h2>Technical skills</h2><dl>
+<dt>Digital hardware</dt><dd>VHDL, Verilog, SystemVerilog, Vivado HLS, ModelSim, AXI-Stream and FPGA testbench design</dd>
+<dt>Embedded systems</dt><dd>C/C++, STM32 register-level programming, ATmega32, Arduino, PlatformIO and Proteus</dd>
+<dt>Signal processing and machine learning</dt><dd>MATLAB, Simulink, Python, NumPy, SciPy, OpenCV, Librosa, scikit-learn and TensorFlow</dd>
+<dt>Languages</dt><dd>Persian (native), English and Japanese (elementary)</dd></dl></section>
+<section class="split"><h2>Get in touch</h2><div><h3>Graduate research · 2027</h3><p>I’m looking for a research-based master’s position in digital hardware, signal processing or optical communication. I’d be glad to discuss my work or hear about projects in your lab.</p><a class="inline" href="mailto:armin.mashhadi.ebrahim@gmail.com">Email me ↗</a></div></section></main><footer><a href="mailto:armin.mashhadi.ebrahim@gmail.com">armin.mashhadi.ebrahim@gmail.com</a><a href="https://www.linkedin.com/in/armin-mashhadi-ebrahim/">LinkedIn ↗</a><a href="https://github.com/ARSHMINGHM">GitHub ↗</a><a href="#top">Top ↑</a></footer></body></html>
