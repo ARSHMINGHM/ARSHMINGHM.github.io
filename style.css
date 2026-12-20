@@ -91,3 +91,16 @@ dl{margin:0}dt{font-size:21px;letter-spacing:-.03em}dd{margin:9px 0 24px;color:#
 #record th,#record td{font-size:15px}
 #record td:last-child{color:var(--blue);font-weight:bold}
 @media(max-width:740px){.term{display:block}.term h3{margin-bottom:28px}.term li{padding-left:22px}.term p{font-size:15px}.term .label{font-size:11px}#record th,#record td{font-size:14px}#teaching .sectionhead .label{font-size:10px;letter-spacing:.04em}}
+.identity{display:flex;align-items:center;gap:18px}
+.identity .label{line-height:1.5}
+.portrait{position:relative;flex:none;width:clamp(105px,9.6vw,146px);aspect-ratio:1;margin-left:-5px}
+.headshot{position:absolute;inset:9%;border-radius:50%;overflow:hidden}
+.headshot img{width:100%;height:100%;display:block;object-fit:cover;transform:scale(2.86);transform-origin:49.5% 51%;filter:brightness(1.12)}
+.halo{position:absolute;width:100%;inset:0;pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+.halo{animation:spin 22s linear infinite}
+.hero:has(figure.still) .halo{animation-play-state:paused}
+.headshot{animation:reveal-face .65s var(--ease) both}
+@keyframes reveal-face{from{opacity:0;transform:scale(.84)}to{opacity:1;transform:scale(1)}}
+}
+@media(max-width:740px){.hero{padding-top:28px}.identity{gap:12px}.portrait{width:104px}}
