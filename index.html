@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Armin Mashhadi Ebrahim — Electrical Engineering</title>
+<meta name="description" content="FPGA design, optical communication and signal processing at Shahid Beheshti University. Projects, teaching, CV and academic transcript.">
+<link rel="stylesheet" href="style.css"><script defer src="motion.js"></script>
+</head><body id="top">
+<header><a href="#top" aria-label="Armin Mashhadi Ebrahim, home"><svg width="74" height="36" viewBox="0 0 74 36" aria-hidden="true"><path d="M0 33 16 3 32 33H22L16 20 10 33ZM26 3H36L46 20 56 3H65V33H56V20L46 36Z"/><circle cx="70" cy="6" r="4" fill="#ed4526"/></svg></a>
+<nav><a href="#work">Projects</a><a href="#teaching">Teaching</a><a href="#record">Academics</a></nav>
+<a class="contact" href="mailto:armin.mashhadi.ebrahim@gmail.com">Get in touch <span>↗</span></a></header>
+<main>
+<div class="hero">
+<div class="intro"><div class="label"><i></i> Electrical Engineering</div>
+<h1>Armin<br>Mashhadi<br>Ebrahim<span>.</span></h1>
+<p>I’m an electrical engineering student at Shahid Beheshti University in Tehran. I build FPGA systems for image processing and optical communication.</p>
+<div class="actions"><a download="Armin-Mashhadi-Ebrahim-CV.pdf" href="cv.pdf">Download CV <b>↓</b></a><a download="Armin-Mashhadi-Ebrahim-Transcript.pdf" href="transcript.pdf">Transcript <b>↓</b></a></div>
+</div>
+<figure>
+<svg viewBox="0 0 540 540" role="img" aria-label="Kinetic print of an optical signal passing across a red sun and a blue arc">
+<defs>
+<pattern id="grid" width="55" height="55" patternUnits="userSpaceOnUse" x="50" y="50"><path d="M55 0H0V55" fill="none" stroke="#181816" stroke-width=".75" opacity=".34"/></pattern>
+<pattern id="dots" width="11" height="11" patternUnits="userSpaceOnUse"><circle cx="5.5" cy="5.5" r="1.6"/></pattern>
+<pattern id="gold" width="18" height="18" patternUnits="userSpaceOnUse"><path fill="#c28b26" d="M1 1H16V16H1Z"/><path fill="#f6f3eb" d="M5 5H12V12H5Z"/></pattern>
+<filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".63" numOctaves="3" stitchTiles="stitch"/></filter>
+</defs>
+<path fill="url(#grid)" d="M50 50H491V491H50Z"/>
+<g stroke="#191915" stroke-width="1" fill="none"><path d="M28 490H517M50 21V514M490 27V516M24 50H513M34 270H520M270 20V518M23 517 518 22"/>
+<circle cx="270" cy="270" r="220" stroke-width=".7"/></g>
+<circle class="sun" cx="360" cy="178" r="143" fill="#ed4526"/>
+<path fill="url(#dots)" d="M49 50H182V180H49Z"/>
+<path fill="#154bb1" d="M50 490V270A220 220 0 0 1 270 490Z"/>
+<path fill="url(#gold)" d="M343 344H489V490H343Z"/>
+<g class="tracks" fill="none" stroke="#161614" stroke-width="4.3"></g>
+<g class="orbit"><circle cx="270" cy="50" r="14" fill="#161614"/><circle cx="270" cy="490" r="9" fill="#f7f4ec" stroke="#161614" stroke-width="2"/></g>
+<circle cx="270" cy="270" r="16" fill="#f7f4ec"/><circle cx="270" cy="270" r="7"/>
+<g stroke="#141414" stroke-width="2"><path d="M42 50H58M50 42V58M482 490H498M490 482V498M42 490H58M50 482V498M482 50H498M490 42V58"/></g>
+<path filter="url(#paper)" opacity=".22" style="mix-blend-mode:multiply" d="M0 0H540V540H0Z"/>
+</svg>
+<figcaption><span>Fig. 01 &nbsp; / &nbsp; Optical signal</span><button type="button" aria-label="Pause animation">Ⅱ</button></figcaption>
+</figure></div>
+<section id="work"><div class="sectionhead"><h2>Selected projects</h2><a href="https://github.com/ARSHMINGHM">GitHub <span>↗</span></a></div>
+<article><div class="tile t0"></div><div><div class="label">Bachelor’s project · FPGA</div><h3><a href="https://github.com/ARSHMINGHM/CubeOCC">CubeOCC <span>↗</span></a></h3></div><p>How can a camera read an 8 × 8 grid of light? In a two-person project, I built the frame generator, contributed RTL for perspective correction and integrated a fixed-point classifier with UART. We’ve reached simulation and synthesis. Physical FPGA testing is still ahead.</p></article>
+<article><div class="tile t1"></div><div><div class="label">Optical link · Arduino</div><h3><a href="https://github.com/SBU-Lifi-Communication/lifi_sending_text_arduino_7_25_2025">Light to text <span>↗</span></a></h3></div><p>I built and calibrated a receiver that reads text sent by a blinking LED. I tested the message framing in loopback, then ran the link across two separate Arduino boards.</p></article>
+<article><div class="tile t2"></div><div><div class="label">Image processing · HLS</div><h3><a href="https://github.com/ARSHMINGHM/Real-Time-Edge-Detection-on-FPGA-VHDL-">Haar wavelets <span>↗</span></a></h3></div><p>I split 2 × 2 pixel blocks into four frequency bands to capture changes in brightness. I tested the transform in Python and C, then generated RTL with Vivado HLS.</p></article>
+<article><div class="tile t3"></div><div><div class="label">Speech · Machine learning</div><h3><a href="https://arshminghm.github.io/Spoken-Language-Identification-SLID-Project/">Spoken language ID <span>↗</span></a></h3></div><p>I extracted MFCC and log-Mel features from speech in four languages and compared three classifiers using the same audio features.</p></article>
+</section>
+<section id="teaching" class="split"><h2>Teaching</h2><div><h3>Shahid Beheshti University</h3><p>I coordinate teaching assistants for Logic Circuits and Communication Systems. For Signals and Systems, I led weekly tutorials and wrote exam practice sets. I also recorded AVR programming lessons for Digital Systems II.</p>
+<h3>DGUT–CNAM</h3><p>I developed about 40 digital signal processing problems with worked solutions and refined them with Prof. Sadough.</p></div></section>
+<section id="record" class="split"><h2>Academics</h2><div><h3>B.Sc. in Electrical Engineering</h3><p>Shahid Beheshti University, Tehran · 2022–present<br>GPA 17.31/20 across 124 graded credits. Bachelor’s project 20/20.</p>
+<a class="doc" href="cv.pdf">Curriculum vitae <small>PDF ↗</small></a><a class="doc" href="transcript.pdf">Unofficial transcript <small>PDF ↗</small></a></div></section>
+</main><footer><a href="mailto:armin.mashhadi.ebrahim@gmail.com">armin.mashhadi.ebrahim@gmail.com</a><a href="https://www.linkedin.com/in/armin-mashhadi-ebrahim/">LinkedIn ↗</a><a href="https://github.com/ARSHMINGHM">GitHub ↗</a><a href="#top">Top ↑</a></footer></body></html>

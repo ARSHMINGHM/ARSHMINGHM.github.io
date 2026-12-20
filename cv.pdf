@@ -1,0 +1,79 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F0 3 0 R /F1 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4892 >>
+stream
+.73 .18 .08 rg BT /F1 11 Tf 42 793 Td (ARMIN MASHHADI EBRAHIM) Tj ET
+.09 .10 .11 rg BT /F1 9 Tf 425 793 Td (SBU    /    DEC 2026    /    01) Tj ET
+.7 G .5 w 42 780 m 553 780 l S
+.09 .10 .11 rg BT /F1 29 Tf 42 737 Td (Armin Mashhadi Ebrahim) Tj ET
+.09 .10 .11 rg BT /F0 14 Tf 42 712 Td (Digital hardware, signal processing and embedded systems) Tj ET
+.09 .10 .11 rg BT /F0 10 Tf 42 689 Td (github.com/ARSHMINGHM      /      linkedin.com/in/armin-mashhadi-ebrahim) Tj ET
+.7 G .5 w 42 665 m 553 665 l S
+.73 .18 .08 rg BT /F1 10 Tf 42 650 Td (EDUCATION) Tj ET
+.09 .10 .11 rg BT /F1 10.3 Tf 42 628 Td (B.Sc. in Electrical Engineering   /   Shahid Beheshti University, Tehran   /   2022 - present) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 613.3 Td (GPA 17.31/20 across 124 graded credits. Bachelor's project 20/20.) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 598.6 Td (Digital Systems I and II 20/20 each, Automated Digital Circuit Design Using VHDL 19.1/20,) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 583.9000000000001 Td (Embedded Systems 19/20. Current courses include DSP and Microprocessor Systems.) Tj ET
+.7 G .5 w 42 581.2 m 553 581.2 l S
+.73 .18 .08 rg BT /F1 10 Tf 42 566.2 Td (RESEARCH AND ENGINEERING) Tj ET
+.09 .10 .11 rg BT /F1 10.3 Tf 42 544.2 Td (CubeOCC   /   Two-person bachelor's project   /   Supervised by Prof. Sadough) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 529.5 Td (Designed optical frames and Hamming encoding for an 8 x 8 grid. Contributed receiver RTL for region) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 514.8000000000001 Td (selection and perspective correction. Tested PCA and LDA features, exported fixed-point models and) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 500.1000000000001 Td (integrated classifier and UART modules in simulation. Hardware testing is pending.) Tj ET
+.09 .10 .11 rg BT /F1 10.3 Tf 42 482.4000000000001 Td (LiFi Communication Team   /   Shahid Beheshti University   /   July 2025 - present) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 467.7000000000001 Td (Developed message framing and receiver calibration for an Arduino optical text link. Tested loopback) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 453.0000000000001 Td (and transmission between two boards using an LED and a light-dependent resistor.) Tj ET
+.09 .10 .11 rg BT /F1 10.3 Tf 42 435.3000000000001 Td (Xerox UAV Team   /   February - August 2025) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 420.60000000000014 Td (Assembled a 10-inch quadcopter, integrated its electronics and tuned the flight controller in INAV.) Tj ET
+.7 G .5 w 42 417.90000000000015 m 553 417.90000000000015 l S
+.73 .18 .08 rg BT /F1 10 Tf 42 402.90000000000015 Td (TEACHING) Tj ET
+.09 .10 .11 rg BT /F1 10.3 Tf 42 380.90000000000015 Td (Teaching assistant   /   Shahid Beheshti University   /   January 2025 - present) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 366.20000000000016 Td (Coordinate TA teams for Logic Circuits and Communication Systems. Prepare quizzes and projects.) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 351.50000000000017 Td (Led weekly Signals and Systems tutorials and recorded AVR lessons for Digital Systems II.) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 336.8000000000002 Td (Additional courses include Digital Systems I, Technical English and Advanced Programming.) Tj ET
+.09 .10 .11 rg BT /F1 10.3 Tf 42 319.10000000000014 Td (Digital Signal Processing   /   DGUT-CNAM   /   October 2025 - February 2026) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 304.4000000000001 Td (Developed about 40 problems with worked solutions and refined them with Prof. Sadough.) Tj ET
+.7 G .5 w 42 301.70000000000005 m 553 301.70000000000005 l S
+.73 .18 .08 rg BT /F1 10 Tf 42 286.70000000000005 Td (SELECTED PROJECTS) Tj ET
+.09 .10 .11 rg BT /F1 10.3 Tf 42 264.70000000000005 Td (Haar-wavelet image processing   /   Python, C, Vivado HLS) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 250 Td (Implemented a 2 x 2 transform with four subbands, wrote C testbenches and generated RTL.) Tj ET
+.09 .10 .11 rg BT /F1 10.3 Tf 42 232.29999999999995 Td (Spoken language identification   /   Python, Librosa, scikit-learn) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 217.5999999999999 Td (Compared SVM, MLP and decision-tree classifiers using MFCC and log-Mel features for four languages.) Tj ET
+.7 G .5 w 42 214.89999999999986 m 553 214.89999999999986 l S
+.73 .18 .08 rg BT /F1 10 Tf 42 199.89999999999986 Td (TOOLS AND LANGUAGES) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 180.89999999999986 Td (VHDL, Verilog, SystemVerilog, Vivado, ModelSim, AXI-Stream, STM32, AVR, C/C++, MATLAB,) Tj ET
+.09 .10 .11 rg BT /F0 10.3 Tf 42 166.19999999999982 Td (Python, OpenCV, TensorFlow and Git. Native Persian, English \(TOEFL iBT 4.5/6\), elementary Japanese.) Tj ET
+.7 G .5 w 42 52 m 553 52 l S
+.09 .10 .11 rg BT /F0 9 Tf 42 32 Td (Electrical Engineering    /    Shahid Beheshti University) Tj ET
+.09 .10 .11 rg BT /F0 9 Tf 390 32 Td (armin.mashhadi.ebrahim@gmail.com) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5339
+%%EOF
